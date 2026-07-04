@@ -1,0 +1,11 @@
+{
+  "prompts_path": "/content/project/prompts.jsonl",
+  "outdir": "/content/project/activations",
+  "model_name": "Qwen/Qwen-7B",
+  "max_length": 768,
+  "batch_size": 1,
+  "dtype": "float16",
+  "save_dtype": "float16",
+  "device_map": "auto",
+  "limit": null
+}

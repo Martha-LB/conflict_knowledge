@@ -1,0 +1,33 @@
+{
+  "activations_dir": "/content/project/activations",
+
+  "outdir": "/content/project/geometry_outputs",
+
+  "conditions": {
+    "parametric": "P",
+    "counter": "K",
+    "question": "Q"
+  },
+
+  "answers": {
+    "memory_answer": "A",
+    "counter_answer": "B"
+  },
+
+  "stage1": {
+    "sv_threshold": 1e-10,
+    "metrics": ["euclidean", "cosine"],
+    "z_alpha": 1.96,
+    "min_frac_valid": 0.95
+  },
+
+  "stage2": {
+    "patching_layer": 5,
+    "patching_n_samples": 1000
+  },
+
+  "stage3": {
+    "k_dirichlet": [5, 10, 20, 50],
+    "spearman_stability_threshold": 0.9
+  }
+}
